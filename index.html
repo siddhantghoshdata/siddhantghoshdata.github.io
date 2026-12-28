@@ -1,0 +1,1443 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Siddhant Ghosh — Data Analytics, BI Integrity &amp; AI Automation</title>
+  <meta name="description" content="Data Analyst (Apprentice) at Google (Trust &amp; Safety) | M.Sc. Physics, Indian Institute of Technology, Guwahati. SQL ETL pipelines, Looker Studio BI audits, statistical research, and guarded AI workflows." />
+
+  <!-- Open Graph / LinkedIn Share Card -->
+  <meta property="og:title" content="Siddhant Ghosh — Data Analytics &amp; Trust &amp; Safety Portfolio" />
+  <meta property="og:description" content="150+ global policy escalations resolved · 18-point BI data integrity audit (2.5× catch) · 3-stage SQL ETL · Guarded AI triage workflows." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://siddhantghoshdata.github.io/" />
+
+  <!-- Clean Material-Inspired Fonts (Google Fonts with crisp system fallbacks) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&family=Roboto+Mono:wght@400;500&display=swap" rel="stylesheet" />
+
+  <style>
+    :root {
+      --bg: #F8F9FA;
+      --surface: #FFFFFF;
+      --surface-subtle: #F1F3F4;
+      --text: #202124;
+      --muted: #5F6368;
+      --border: #DADCE0;
+      --border-soft: #E8EAED;
+      --blue: #1A73E8;
+      --blue-hover: #1557B0;
+      --blue-tint: rgba(26, 115, 232, 0.10);
+      --red: #D93025;
+      --red-tint: rgba(217, 48, 37, 0.10);
+      --yellow: #F9AB00;
+      --yellow-text: #B06000;
+      --yellow-tint: rgba(249, 171, 0, 0.14);
+      --green: #1E8E3E;
+      --green-tint: rgba(30, 142, 62, 0.11);
+      --shadow: 0 1px 2px rgba(60, 64, 67, 0.08), 0 1px 3px 1px rgba(60, 64, 67, 0.04);
+      --shadow-hover: 0 4px 12px rgba(60, 64, 67, 0.12);
+      --backdrop: rgba(32, 33, 36, 0.55);
+    }
+
+    [data-theme="dark"] {
+      --bg: #121316;
+      --surface: #1C1E22;
+      --surface-subtle: #25282E;
+      --text: #E8EAED;
+      --muted: #9AA0A6;
+      --border: #353940;
+      --border-soft: #2A2D34;
+      --blue: #8AB4F8;
+      --blue-hover: #AECBFA;
+      --blue-tint: rgba(138, 180, 248, 0.14);
+      --red: #F28B82;
+      --red-tint: rgba(242, 139, 130, 0.14);
+      --yellow: #FDD663;
+      --yellow-text: #FDD663;
+      --yellow-tint: rgba(253, 214, 99, 0.14);
+      --green: #81C995;
+      --green-tint: rgba(129, 201, 149, 0.14);
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --shadow-hover: 0 6px 18px rgba(0, 0, 0, 0.45);
+      --backdrop: rgba(0, 0, 0, 0.72);
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Plus Jakarta Sans', 'Inter', -apple-system, sans-serif;
+      margin: 0;
+      letter-spacing: -0.02em;
+    }
+    p { margin: 0; }
+    a { color: inherit; text-decoration: none; }
+
+    .mono {
+      font-family: 'Roboto Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-variant-numeric: tabular-nums;
+    }
+
+    /* 4-Color Material Top Stripe */
+    .top-stripe {
+      position: sticky;
+      top: 0;
+      z-index: 60;
+      display: flex;
+      height: 4px;
+      width: 100%;
+    }
+    .top-stripe span { flex: 1; }
+    .top-stripe .s-blue { background: #1A73E8; }
+    .top-stripe .s-red { background: #D93025; }
+    .top-stripe .s-yellow { background: #F9AB00; }
+    .top-stripe .s-green { background: #1E8E3E; }
+
+    /* Sticky Header */
+    header {
+      position: sticky;
+      top: 4px;
+      z-index: 50;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+    }
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .nav-inner {
+      height: 58px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 600;
+      font-size: 14px;
+      flex-shrink: 0;
+    }
+    .brand-mark {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: #1A73E8;
+      color: #FFFFFF;
+      font-weight: 700;
+      font-size: 12px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+    }
+    nav {
+      display: none;
+      align-items: center;
+      gap: 24px;
+      font-size: 13px;
+      font-weight: 500;
+      color: var(--muted);
+    }
+    nav a:hover { color: var(--text); }
+    @media (min-width: 768px) { nav { display: flex; } }
+
+    .nav-actions { display: flex; align-items: center; gap: 8px; }
+
+    /* Buttons & Pills */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 500;
+      padding: 8px 15px;
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--text);
+      font-family: inherit;
+      transition: border-color 0.15s, background-color 0.15s, transform 0.1s;
+    }
+    .btn:hover { border-color: var(--blue); }
+    .btn-primary {
+      background: #1A73E8;
+      border-color: #1A73E8;
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background: #1557B0;
+      border-color: #1557B0;
+    }
+    .btn-icon {
+      padding: 8px;
+      width: 34px;
+      height: 34px;
+    }
+
+    /* Main Sections */
+    main {
+      padding: 40px 0 64px;
+      display: flex;
+      flex-direction: column;
+      gap: 48px;
+    }
+
+    /* Hero */
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 24px;
+      align-items: start;
+    }
+    @media (min-width: 900px) {
+      .hero-grid { grid-template-columns: 1.75fr 1fr; gap: 28px; }
+    }
+    .hero-left { display: flex; flex-direction: column; gap: 16px; }
+
+    .hero-identity {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .avatar-ring {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      padding: 3px;
+      background: conic-gradient(#1A73E8 0deg 90deg, #D93025 90deg 180deg, #F9AB00 180deg 270deg, #1E8E3E 270deg 360deg);
+      flex-shrink: 0;
+      box-shadow: var(--shadow);
+    }
+    .avatar-img {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      object-fit: cover;
+      object-position: center top;
+      border: 2.5px solid var(--bg);
+      display: block;
+      background: var(--surface);
+    }
+    .avatar-fallback {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      border: 2.5px solid var(--bg);
+      background: var(--surface);
+      color: var(--blue);
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-weight: 700;
+      font-size: 22px;
+      display: none;
+      align-items: center;
+      justify-content: center;
+    }
+    .identity-meta {
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+      min-width: 0;
+    }
+    .identity-name {
+      font-family: 'Plus Jakarta Sans', 'Inter', sans-serif;
+      font-size: 20px;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    .status-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      width: fit-content;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      font-size: 12px;
+      color: var(--muted);
+    }
+    .status-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: #1E8E3E;
+      flex-shrink: 0;
+    }
+    .hero-title {
+      font-size: clamp(28px, 4vw, 38px);
+      line-height: 1.18;
+      font-weight: 700;
+    }
+    .hero-lead {
+      font-size: 15px;
+      color: var(--muted);
+      max-width: 650px;
+    }
+    .hero-lead strong { color: var(--text); font-weight: 600; }
+
+    .roles-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      font-size: 12px;
+    }
+    .roles-label { font-weight: 600; color: var(--muted); margin-right: 2px; }
+    .role-tag {
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      color: var(--text);
+      font-weight: 500;
+    }
+
+    .hero-cta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      padding-top: 4px;
+    }
+
+    /* Card Generic */
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 16px;
+      padding: 18px 20px;
+      box-shadow: var(--shadow);
+    }
+
+    /* Domain Profile Card */
+    .profile-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding-bottom: 12px;
+      margin-bottom: 12px;
+      border-bottom: 1px solid var(--border-soft);
+      font-size: 13px;
+      font-weight: 600;
+    }
+    .profile-badge {
+      font-size: 12px;
+      padding: 2px 8px;
+      border-radius: 6px;
+      background: var(--blue-tint);
+      color: var(--blue);
+    }
+    .profile-list { display: flex; flex-direction: column; gap: 12px; font-size: 13px; }
+    .profile-item { display: flex; align-items: flex-start; gap: 10px; }
+    .dot { width: 8px; height: 8px; border-radius: 50%; margin-top: 6px; flex-shrink: 0; }
+    .profile-item-title { font-weight: 600; font-size: 13px; }
+    .profile-item-sub { color: var(--muted); font-size: 12px; }
+
+    /* Section Header */
+    .sec-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 12px;
+      margin-bottom: 16px;
+    }
+    .sec-kicker {
+      font-size: 12px;
+      font-weight: 600;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+    }
+    .sec-title { font-size: 22px; font-weight: 700; }
+    .sec-sub { font-size: 13px; color: var(--muted); margin-top: 4px; }
+
+    /* KPI Grid */
+    .kpi-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 560px) { .kpi-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 900px) { .kpi-grid { grid-template-columns: repeat(4, 1fr); } }
+
+    .kpi-card {
+      border-top-width: 3px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .kpi-label { font-size: 12px; font-weight: 500; color: var(--muted); }
+    .kpi-val { font-size: 26px; font-weight: 700; line-height: 1.15; }
+    .kpi-desc { font-size: 12px; color: var(--muted); }
+
+    /* Filter Chips */
+    .filter-bar {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      overflow-x: auto;
+      padding-bottom: 4px;
+      scrollbar-width: none;
+    }
+    .filter-bar::-webkit-scrollbar { display: none; }
+    .chip {
+      white-space: nowrap;
+      padding: 6px 13px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: var(--surface);
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 500;
+      cursor: pointer;
+      font-family: inherit;
+      transition: all 0.15s;
+    }
+    .chip:hover { color: var(--text); border-color: var(--blue); }
+    .chip.active {
+      background: var(--blue-tint);
+      border-color: var(--blue);
+      color: var(--blue);
+      font-weight: 600;
+    }
+
+    /* Case Studies Grid */
+    .projects-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 16px;
+    }
+    @media (min-width: 720px) { .projects-grid { grid-template-columns: repeat(2, 1fr); } }
+
+    .case-card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 16px;
+      cursor: pointer;
+      transition: border-color 0.15s, box-shadow 0.15s, transform 0.15s;
+      text-align: left;
+    }
+    .case-card:hover {
+      border-color: var(--blue);
+      box-shadow: var(--shadow-hover);
+      transform: translateY(-1px);
+    }
+    .case-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 10px;
+    }
+    .metric-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .view-flow { font-size: 12px; font-weight: 500; color: var(--muted); }
+    .case-card:hover .view-flow { color: var(--blue); }
+    .case-title { font-size: 16px; font-weight: 600; line-height: 1.35; margin-bottom: 8px; }
+    .case-summary { font-size: 13px; color: var(--muted); }
+    .tool-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+      padding-top: 12px;
+      border-top: 1px solid var(--border-soft);
+    }
+    .tool-tag {
+      padding: 3px 8px;
+      border-radius: 6px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-soft);
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    .show-all-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-top: 14px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .link-btn {
+      background: none;
+      border: 0;
+      padding: 0;
+      font-family: inherit;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--blue);
+      cursor: pointer;
+    }
+    .link-btn:hover { text-decoration: underline; }
+
+    /* Skills Grid */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 14px;
+    }
+    @media (min-width: 640px) { .skills-grid { grid-template-columns: repeat(2, 1fr); } }
+    @media (min-width: 960px) {
+      .skills-grid { grid-template-columns: repeat(3, 1fr); }
+      .span-2 { grid-column: span 2; }
+    }
+    .skill-head {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      margin-bottom: 12px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+    .sq { width: 10px; height: 10px; border-radius: 3px; flex-shrink: 0; }
+    .skill-pills { display: flex; flex-wrap: wrap; gap: 6px; }
+    .skill-pill {
+      padding: 4px 10px;
+      border-radius: 6px;
+      background: var(--surface-subtle);
+      border: 1px solid var(--border-soft);
+      font-size: 12px;
+      color: var(--text);
+    }
+
+    /* Experience + Education */
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 28px;
+    }
+    @media (min-width: 900px) { .two-col { grid-template-columns: 1.45fr 1fr; } }
+
+    .timeline {
+      border-left: 2px solid var(--border);
+      padding-left: 20px;
+      margin-left: 6px;
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+    }
+    .tl-item { position: relative; }
+    .tl-dot {
+      position: absolute;
+      left: -27px;
+      top: 22px;
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      box-shadow: 0 0 0 4px var(--bg);
+    }
+    .tl-head {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: baseline;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .tl-role { font-size: 14px; font-weight: 600; }
+    .tl-date { font-size: 12px; color: var(--muted); }
+    .tl-loc { font-size: 12px; color: var(--muted); margin-bottom: 8px; }
+    .tl-list {
+      margin: 0;
+      padding-left: 18px;
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    .edu-stack { display: flex; flex-direction: column; gap: 12px; }
+    .edu-top {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      margin-bottom: 6px;
+      font-size: 12px;
+    }
+    .badge-soft {
+      padding: 2px 9px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+    .cert-card { border-left: 3px solid #1E8E3E; }
+    .cert-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      margin-top: 8px;
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--blue);
+    }
+    .cert-link:hover { text-decoration: underline; }
+
+    /* Contact / Footer */
+    .contact-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+    .contact-bottom {
+      padding-top: 14px;
+      border-top: 1px solid var(--border-soft);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 12px;
+      color: var(--muted);
+    }
+
+    /* Modals */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      z-index: 100;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 16px;
+      background: var(--backdrop);
+      backdrop-filter: blur(4px);
+    }
+    .modal-backdrop.open { display: flex; }
+    .modal-panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      width: 100%;
+      max-width: 680px;
+      max-height: 88vh;
+      overflow-y: auto;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.25);
+    }
+    .modal-panel.sm { max-width: 460px; }
+    .modal-header {
+      position: sticky;
+      top: 0;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 16px 20px;
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .modal-close {
+      width: 32px;
+      height: 32px;
+      border-radius: 50%;
+      border: 1px solid var(--border);
+      background: transparent;
+      color: var(--muted);
+      cursor: pointer;
+      flex-shrink: 0;
+      font-size: 14px;
+    }
+    .modal-close:hover { color: var(--text); border-color: var(--text); }
+    .modal-body {
+      padding: 20px;
+      display: flex;
+      flex-direction: column;
+      gap: 18px;
+      font-size: 14px;
+    }
+    .diagram-box {
+      background: var(--bg);
+      border: 1px solid var(--border-soft);
+      border-radius: 12px;
+      padding: 12px;
+    }
+    .diagram-scroll { width: 100%; overflow-x: auto; margin-top: 8px; }
+    .outcome-box {
+      background: var(--green-tint);
+      border: 1px solid rgba(30, 142, 62, 0.28);
+      border-radius: 12px;
+      padding: 14px;
+    }
+    .modal-list {
+      margin: 6px 0 0;
+      padding-left: 18px;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+    .hidden { display: none !important; }
+  </style>
+</head>
+<body>
+  <!-- 4-Color Material Top Accent Hairline -->
+  <div class="top-stripe" aria-hidden="true">
+    <span class="s-blue"></span>
+    <span class="s-red"></span>
+    <span class="s-yellow"></span>
+    <span class="s-green"></span>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header>
+    <div class="container nav-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark">SG</span>
+        <span>Siddhant Ghosh</span>
+      </a>
+
+      <nav aria-label="Primary">
+        <a href="#impact">Impact</a>
+        <a href="#case-studies">Case Studies</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="#credentials">Credentials</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button id="themeToggle" type="button" class="btn btn-icon" title="Toggle light/dark mode" aria-label="Toggle light or dark mode">◐</button>
+        <button id="resumeBtn" type="button" class="btn btn-primary">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+          Request CV
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top" class="container">
+    <!-- HERO -->
+    <section class="hero-grid">
+      <div class="hero-left">
+        <div class="hero-identity">
+          <div class="avatar-ring">
+            <img src="./profile.jpg" alt="Siddhant Ghosh" class="avatar-img"
+                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+            <span class="avatar-fallback" aria-hidden="true">SG</span>
+          </div>
+          <div class="identity-meta">
+            <div class="identity-name">Siddhant Ghosh</div>
+            <div class="status-pill">
+              <span class="status-dot"></span>
+              <span>Data Analyst (Apprentice), Trust &amp; Safety · Google · Hyderabad, India</span>
+            </div>
+          </div>
+        </div>
+
+        <h1 class="hero-title">Data Analytics, BI Integrity &amp; AI Automation for Trust &amp; Safety.</h1>
+
+        <p class="hero-lead">
+          I troubleshoot broken SQL reporting, audit executive dashboards for hidden metric defects, and build Python and AI monitoring workflows that eliminate manual work. M.Sc. Physics graduate from <strong>Indian Institute of Technology, Guwahati</strong> with <strong>150+ global policy escalations</strong> resolved across APAC, EMEA, and North America.
+        </p>
+
+        <div class="roles-row">
+          <span class="roles-label">Open to:</span>
+          <span class="role-tag">Data Analyst</span>
+          <span class="role-tag">Business Analyst</span>
+          <span class="role-tag">Analytics &amp; Automation</span>
+          <span class="role-tag">Trust &amp; Safety Analytics</span>
+        </div>
+
+        <div class="hero-cta">
+          <a href="#case-studies" class="btn btn-primary">Explore Case Studies →</a>
+          <button id="copyEmailHero" type="button" class="btn">
+            <span id="copyEmailHeroLabel">siddhant.ghosh.work@gmail.com</span>
+          </button>
+          <a href="https://www.linkedin.com/in/siddhant-ghosh-/" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn ↗</a>
+          <a href="https://github.com/siddhantghoshdata" target="_blank" rel="noopener noreferrer" class="btn">GitHub ↗</a>
+        </div>
+      </div>
+
+      <!-- Domain Profile Snapshot -->
+      <aside class="card">
+        <div class="profile-head">
+          <span>Core Domain Profile</span>
+          <span class="profile-badge mono">SQL · Py · BI</span>
+        </div>
+        <div class="profile-list">
+          <div class="profile-item">
+            <span class="dot" style="background:#1A73E8;"></span>
+            <div>
+              <div class="profile-item-title">SQL &amp; Data Pipelines</div>
+              <div class="profile-item-sub">GoogleSQL joins, atomic ETL, validation</div>
+            </div>
+          </div>
+          <div class="profile-item">
+            <span class="dot" style="background:#D93025;"></span>
+            <div>
+              <div class="profile-item-title">BI &amp; Data Integrity Audits</div>
+              <div class="profile-item-sub">Looker Studio, KPI governance, formula RCA</div>
+            </div>
+          </div>
+          <div class="profile-item">
+            <span class="dot" style="background:#1E8E3E;"></span>
+            <div>
+              <div class="profile-item-title">Guarded AI &amp; Automation</div>
+              <div class="profile-item-sub">Google ADK, Gemini API, deterministic checks</div>
+            </div>
+          </div>
+          <div class="profile-item">
+            <span class="dot" style="background:#F9AB00;"></span>
+            <div>
+              <div class="profile-item-title">Trust &amp; Safety Operations</div>
+              <div class="profile-item-sub">Escalations, reviewer research, KB standards</div>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <!-- KPI SCORECARD STRIP -->
+    <section id="impact">
+      <div class="sec-head" style="margin-bottom:12px;">
+        <h2 class="sec-kicker">Verified Impact Scorecards</h2>
+        <span class="mono" style="font-size:12px; color:var(--muted);">Operational &amp; Analytics Highlights</span>
+      </div>
+      <div class="kpi-grid">
+        <div class="card kpi-card" style="border-top-color:#1A73E8;">
+          <div class="kpi-label">Global Policy Escalations</div>
+          <div class="kpi-val mono">150+</div>
+          <div class="kpi-desc">Resolved across APAC, EMEA &amp; North America</div>
+        </div>
+        <div class="card kpi-card" style="border-top-color:#D93025;">
+          <div class="kpi-label">Missing-Data Error Caught</div>
+          <div class="kpi-val mono">2.5&times;</div>
+          <div class="kpi-desc">Surfaced in 18-point BI formula integrity audit</div>
+        </div>
+        <div class="card kpi-card" style="border-top-color:#1E8E3E;">
+          <div class="kpi-label">Daily Delegations Synced</div>
+          <div class="kpi-val mono">12k–20k</div>
+          <div class="kpi-desc">Simplified 7-step ops flow into 3-stage SQL ETL</div>
+        </div>
+        <div class="card kpi-card" style="border-top-color:#F9AB00;">
+          <div class="kpi-label">Reviewers Surveyed</div>
+          <div class="kpi-val mono">360</div>
+          <div class="kpi-desc">Statistical analysis informing 4 global policy updates</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FILTERABLE CASE STUDIES -->
+    <section id="case-studies">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title">Selected Case Studies</h2>
+          <p class="sec-sub">Filter by domain or click any card for Problem → Approach → Workflow Diagram → Outcomes.</p>
+        </div>
+        <div class="filter-bar" role="tablist" aria-label="Filter case studies">
+          <button data-filter="featured" class="chip active">Featured (4)</button>
+          <button data-filter="all" class="chip">All (8)</button>
+          <button data-filter="bi" class="chip">BI &amp; Audits</button>
+          <button data-filter="sql" class="chip">SQL &amp; ETL</button>
+          <button data-filter="ai" class="chip">AI &amp; Automation</button>
+          <button data-filter="policy" class="chip">Policy &amp; Research</button>
+        </div>
+      </div>
+
+      <div id="projectsGrid" class="projects-grid"></div>
+
+      <div id="showAllWrap" class="show-all-row">
+        <span>Showing 4 flagship projects aligned 1:1 with my 1-page resume.</span>
+        <button id="showAllBtn" type="button" class="link-btn">View all 8 case studies →</button>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <div class="sec-head">
+        <div>
+          <h2 class="sec-title">Skills &amp; Technical Toolkit</h2>
+          <p class="sec-sub">Aligned with hands-on analytics, reporting, automation, and operational delivery.</p>
+        </div>
+      </div>
+      <div class="skills-grid">
+        <div class="card">
+          <div class="skill-head"><span class="sq" style="background:#1A73E8;"></span>Data Analysis</div>
+          <div class="skill-pills">
+            <span class="skill-pill mono">SQL (GoogleSQL)</span>
+            <span class="skill-pill mono">Python (pandas, SciPy)</span>
+            <span class="skill-pill">Excel &amp; Google Sheets</span>
+            <span class="skill-pill">Data Validation</span>
+            <span class="skill-pill">t-tests &amp; z-tests</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="skill-head"><span class="sq" style="background:#D93025;"></span>Reporting &amp; BI</div>
+          <div class="skill-pills">
+            <span class="skill-pill">Looker Studio</span>
+            <span class="skill-pill">Operational Dashboards</span>
+            <span class="skill-pill">Data Quality Audits</span>
+            <span class="skill-pill">KPI Governance</span>
+            <span class="skill-pill">Data Visualization</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="skill-head"><span class="sq" style="background:#1E8E3E;"></span>Automation &amp; AI</div>
+          <div class="skill-pills">
+            <span class="skill-pill mono">Google ADK</span>
+            <span class="skill-pill mono">Gemini API</span>
+            <span class="skill-pill">AI Agent Workflows</span>
+            <span class="skill-pill">LLM Evaluation</span>
+            <span class="skill-pill">API Integrations</span>
+            <span class="skill-pill">Unit Testing</span>
+          </div>
+        </div>
+        <div class="card">
+          <div class="skill-head"><span class="sq" style="background:#F9AB00;"></span>Technical Support &amp; RCA</div>
+          <div class="skill-pills">
+            <span class="skill-pill">Dashboard Troubleshooting</span>
+            <span class="skill-pill">Root Cause Analysis</span>
+            <span class="skill-pill">Issue Triage</span>
+            <span class="skill-pill">SLA Monitoring</span>
+          </div>
+        </div>
+        <div class="card span-2">
+          <div class="skill-head"><span class="sq" style="background:#1A73E8;"></span>Business Analysis &amp; Governance</div>
+          <div class="skill-pills">
+            <span class="skill-pill">Requirements Gathering</span>
+            <span class="skill-pill">BRDs &amp; PRDs</span>
+            <span class="skill-pill">Technical Documentation</span>
+            <span class="skill-pill">Operational Runbooks</span>
+            <span class="skill-pill">Cross-Functional Reviews</span>
+            <span class="skill-pill">Knowledge Base Architecture</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- EXPERIENCE & EDUCATION -->
+    <section id="experience" class="two-col">
+      <div>
+        <h2 class="sec-title" style="margin-bottom:16px;">Experience</h2>
+        <div class="timeline">
+          <div class="card tl-item">
+            <span class="tl-dot" style="background:#1A73E8;"></span>
+            <div class="tl-head">
+              <h3 class="tl-role">Google — Data Analyst (Apprentice), Trust &amp; Safety</h3>
+              <span class="tl-date mono">Apr 2025 – Present</span>
+            </div>
+            <div class="tl-loc">Hyderabad, India</div>
+            <ul class="tl-list">
+              <li>Restored executive Looker Studio reporting across 8 SQL sources and uncovered a 2.5&times; missing-data formula defect in an 18-point audit.</li>
+              <li>Simplified reconciliation of 12,000–20,000 daily access delegations into a 3-stage SQL ETL pipeline and automated SLA alerts for 15+ specialists.</li>
+              <li>Built a 3-agent ticket triage workflow (SQL + Gemini + Issue Tracker API) adopted by engineering for a 24/7 service; resolved 150+ escalations globally.</li>
+              <li>Surveyed 360 global reviewers informing 4 policy updates, audited 214 escalations (141 misrouted), and standardized 17 frontline KB articles.</li>
+            </ul>
+          </div>
+
+          <div class="card tl-item">
+            <span class="tl-dot" style="background:#1E8E3E;"></span>
+            <div class="tl-head">
+              <h3 class="tl-role">KultureHire — Business Analyst Intern</h3>
+              <span class="tl-date mono">Oct 2024 – Nov 2024</span>
+            </div>
+            <div class="tl-loc">Remote</div>
+            <p style="font-size:13px; color:var(--muted);">Compared workplace preferences across 11 countries by standardizing 4,000 survey responses and building interactive Excel dashboards.</p>
+          </div>
+
+          <div class="card tl-item">
+            <span class="tl-dot" style="background:#F9AB00;"></span>
+            <div class="tl-head">
+              <h3 class="tl-role">Self-Employed — Freelance Physics Tutor</h3>
+              <span class="tl-date mono">Sep 2023 – Oct 2024</span>
+            </div>
+            <p style="font-size:13px; color:var(--muted);">Adapted personalized lessons for 20+ students by tracking weekly concept-level error patterns.</p>
+          </div>
+        </div>
+      </div>
+
+      <div id="credentials">
+        <h2 class="sec-title" style="margin-bottom:16px;">Education &amp; Certification</h2>
+        <div class="edu-stack">
+          <div class="card">
+            <div class="edu-top">
+              <span class="mono" style="color:var(--blue); font-weight:500;">June 2023</span>
+              <span class="badge-soft" style="background:var(--blue-tint); color:var(--blue);">Master's</span>
+            </div>
+            <h3 style="font-size:14px; font-weight:600;">Indian Institute of Technology, Guwahati</h3>
+            <p style="font-size:13px; color:var(--muted); margin-top:2px;">M.Sc. in Physics</p>
+          </div>
+
+          <div class="card">
+            <div class="edu-top">
+              <span class="mono" style="color:var(--muted);">October 2020</span>
+              <span class="badge-soft" style="background:var(--surface-subtle); color:var(--muted);">Bachelor's</span>
+            </div>
+            <h3 style="font-size:14px; font-weight:600;">West Bengal State University</h3>
+            <p style="font-size:13px; color:var(--muted); margin-top:2px;">B.Sc. in Physics</p>
+          </div>
+
+          <div class="card cert-card">
+            <div class="edu-top">
+              <span class="mono" style="color:var(--green); font-weight:500;">December 2025</span>
+              <span class="badge-soft" style="background:var(--green-tint); color:var(--green);">Verified</span>
+            </div>
+            <h3 style="font-size:14px; font-weight:600;">Google Data Analytics Professional Certificate</h3>
+            <p style="font-size:13px; color:var(--muted); margin-top:2px;">Issued via Coursera</p>
+            <a href="https://coursera.org/share/30b51527a91fe61409f7e9a426dc32b9" target="_blank" rel="noopener noreferrer" class="cert-link">
+              Verify Credential on Coursera ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT & FOOTER -->
+    <footer id="contact" class="card">
+      <div class="contact-top">
+        <div>
+          <h2 style="font-size:18px; font-weight:700;">Let's Connect</h2>
+          <p style="font-size:13px; color:var(--muted); margin-top:4px;">Open to Data Analyst, Business Analyst, Analytics Automation, and Trust &amp; Safety Analytics opportunities.</p>
+        </div>
+        <div style="display:flex; flex-wrap:wrap; gap:8px;">
+          <button id="copyEmailFooter" type="button" class="btn btn-primary">
+            <span id="copyEmailFooterLabel">Copy Email</span>
+          </button>
+          <button id="resumeBtnFooter" type="button" class="btn">Request CV</button>
+          <a href="https://www.linkedin.com/in/siddhant-ghosh-/" target="_blank" rel="noopener noreferrer" class="btn">LinkedIn ↗</a>
+          <a href="https://github.com/siddhantghoshdata" target="_blank" rel="noopener noreferrer" class="btn">GitHub ↗</a>
+        </div>
+      </div>
+      <div class="contact-bottom">
+        <span>Hyderabad, India · siddhant.ghosh.work@gmail.com</span>
+        <span>Personal portfolio — views, content, and design are my own and do not represent Google.</span>
+      </div>
+    </footer>
+  </main>
+
+  <!-- CASE STUDY MODAL -->
+  <div id="caseModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <div id="modalBadge" class="metric-pill mono" style="margin-bottom:6px;"></div>
+          <h3 id="modalTitle" style="font-size:18px; font-weight:700;"></h3>
+        </div>
+        <button id="closeModal" type="button" class="modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <div class="diagram-box">
+          <div class="sec-kicker">Workflow &amp; Architecture Diagram</div>
+          <div id="modalDiagram" class="diagram-scroll"></div>
+        </div>
+        <div>
+          <div class="sec-kicker" style="margin-bottom:4px;">Problem Context</div>
+          <p id="modalProblem"></p>
+        </div>
+        <div>
+          <div class="sec-kicker">Technical Approach</div>
+          <ul id="modalApproach" class="modal-list"></ul>
+        </div>
+        <div class="outcome-box">
+          <div class="sec-kicker" style="color:var(--green); margin-bottom:4px;">Verified Outcome</div>
+          <p id="modalOutcome"></p>
+        </div>
+        <div id="modalTools" class="tool-row" style="border-top:none; padding-top:0;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- REQUEST CV (RESTRICTED GOOGLE DRIVE) MODAL -->
+  <div id="resumeModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="cvModalTitle">
+    <div class="modal-panel sm">
+      <div class="modal-header">
+        <h3 id="cvModalTitle" style="font-size:16px; font-weight:700;">Request CV (Reader Access)</h3>
+        <button id="closeResumeModal" type="button" class="modal-close" aria-label="Close">✕</button>
+      </div>
+      <div class="modal-body">
+        <p style="color:var(--muted); font-size:13px;">
+          My CV is hosted on Google Drive with <strong style="color:var(--text);">Restricted reader access</strong> rather than publicly downloadable from GitHub. Click below to request instant viewer access, or email me directly if you use Outlook or a non-Google corporate email.
+        </p>
+        <p id="driveMissingNotice" class="hidden" style="font-size:12px; color:var(--yellow-text); background:var(--yellow-tint); padding:10px 12px; border-radius:10px;">
+          Setup reminder: Paste your Restricted Google Drive share link into <code>DRIVE_CV_URL</code> inside <code>index.html</code>.
+        </p>
+        <div style="display:flex; flex-wrap:wrap; justify-content:flex-end; gap:8px;">
+          <a href="mailto:siddhant.ghosh.work@gmail.com?subject=CV%20Access%20Request" class="btn">Email for PDF</a>
+          <a id="driveCvLink" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Request Access on Google Drive ↗</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // CONFIGURATION: Paste your Restricted personal Google Drive PDF URL below
+    // Example: "https://drive.google.com/file/d/1AbCdEfGhIjKlMnOpQrStUvWxYz/view?usp=sharing"
+    // =========================================================================
+    const DRIVE_CV_URL = "https://drive.google.com/file/d/1V4RQiklDquFw2wOixEvJ-4-kzAi8TEK_/view?usp=drive_link";
+
+    const CASE_STUDIES = [
+      {
+        id: 'bi-audit',
+        featured: true,
+        title: 'Executive BI Recovery & 18-Point Data Integrity Audit',
+        categories: ['bi', 'sql'],
+        accent: 'var(--red)',
+        accentBg: 'var(--red-tint)',
+        metricPill: '2.5× Error Caught · 8 SQL Sources',
+        summary: 'Restored broken executive reporting across eight Looker Studio data sources and audited 18 dashboard defects—uncovering a missing-data rate 2.5× higher than reported.',
+        problem: 'Leadership relied on a multi-source Looker Studio dashboard suffering from recurring SQL join breakages and unverified calculated scorecards that masked true data-logging gaps.',
+        approach: [
+          'Diagnosed recurring dashboard errors by tracing mismatched date keys in SQL joins across eight underlying data sources.',
+          'Executed a systematic 18-point data integrity audit reconciling every calculated scorecard against source tables.',
+          'Traced a critical missing-data scorecard formula that counted invalid records instead of missing ones—underreporting the real rate by 2.5×.',
+          'Documented standardized KPI definitions in a stakeholder user guide to ensure consistent executive interpretation.'
+        ],
+        outcome: 'Restored executive Looker Studio reporting across 8 SQL sources, surfaced 18 metric/configuration defects (including the 2.5× formula error), and aligned leadership around documented KPI definitions.',
+        tools: ['GoogleSQL', 'Looker Studio', 'KPI Governance', 'Data Quality Audits'],
+        steps: [
+          { label: '8 SQL Sources', sub: 'Date-key mismatch', color: '#5F6368' },
+          { label: 'SQL Join Fix', sub: 'Standardized grain', color: '#1A73E8' },
+          { label: 'Looker Studio', sub: 'Modular exec views', color: '#1E8E3E' },
+          { label: '18-Point Audit', sub: '2.5× formula catch', color: '#D93025' }
+        ]
+      },
+      {
+        id: 'agent-triage',
+        featured: true,
+        title: 'Three-Agent Ticket Triage Workflow & RAG Blueprint',
+        categories: ['ai', 'sql'],
+        accent: 'var(--blue)',
+        accentBg: 'var(--blue-tint)',
+        metricPill: '3-Agent Pipeline · Adopted for 24/7 Service',
+        summary: 'Built and sandbox-tested a three-agent ticket triage workflow connecting SQL, Gemini, and an issue tracker API; engineering adopted the design for a 24/7 service.',
+        problem: 'Frontline reviewers repeatedly filed edge-case tickets already answered in policy guidance, creating avoidable specialist triage load and slower turnaround.',
+        approach: [
+          'Evaluated three architecture options (static document upload, browser extension, and live SQL-grounded RAG) and documented operational trade-offs.',
+          'Built a three-agent workflow in Python using Google ADK, rolling SQL ingestion, Gemini, and automated issue-tracker commenting inside an isolated sandbox.',
+          'Established a clean separation between deterministic retrieval/filtering and structured LLM precedent classification.'
+        ],
+        outcome: 'Validated end-to-end ingestion-to-commenting safely in sandbox; engineering directly adopted the zero-extension, live-SQL design for a 24/7 production triage service.',
+        tools: ['Python', 'Google ADK', 'Gemini API', 'GoogleSQL', 'Issue Tracker API'],
+        steps: [
+          { label: 'Rolling SQL', sub: 'Ticket queue ingest', color: '#1A73E8' },
+          { label: '3-Agent ADK', sub: 'Gemini classify', color: '#F9AB00' },
+          { label: 'Sandbox API', sub: 'Auto-comment test', color: '#1E8E3E' },
+          { label: '24/7 Service', sub: 'Eng-adopted design', color: '#1A73E8' }
+        ]
+      },
+      {
+        id: 'llm-diff',
+        title: 'Deterministic LLM Diff Verifier & Safety Guardrails',
+        categories: ['ai'],
+        accent: 'var(--green)',
+        accentBg: 'var(--green-tint)',
+        metricPill: '100% Detection · 0 False Alarms · ~91% Token Cut',
+        summary: 'Proved prompt-only LLM document comparisons missed critical scope flips in 5 of 6 runs, then engineered a fail-closed deterministic Python verifier backed by 46 unit tests.',
+        problem: 'Frequent policy revisions created heavy manual drafting cycles, while prompt-only LLM comparison risked silent misses when in-scope and out-of-scope rules flipped.',
+        approach: [
+          'Evaluated LLM comparison accuracy on real structured policy revisions—exposing an 83% miss rate (5 of 6 runs) on a critical scope flip even when explicitly prompted.',
+          'Built a fail-closed deterministic Python diff verifier backed by 46 zero-mock unit tests to guarantee structural change detection before LLM summarization.'
+        ],
+        outcome: 'Achieved 100% (5/5) critical flip detection with 0 false alarms and identified a ~91% prompt-token reduction by passing only verified structural deltas.',
+        tools: ['Python', 'LLM Evaluation', 'Deterministic Verification', 'Unit Testing'],
+        steps: [
+          { label: 'Policy v1 / v2', sub: 'Structured parse', color: '#5F6368' },
+          { label: 'Python Diff', sub: '46 unit tests', color: '#1A73E8' },
+          { label: '100% Catch', sub: '0 false alarms', color: '#1E8E3E' },
+          { label: 'Compact Delta', sub: '~91% fewer tokens', color: '#F9AB00' }
+        ]
+      },
+      {
+        id: 'delegation-etl',
+        featured: true,
+        title: 'High-Volume Access Delegation SQL ETL Pipeline',
+        categories: ['sql'],
+        accent: 'var(--green)',
+        accentBg: 'var(--green-tint)',
+        metricPill: '12k–20k Daily Rows · 7 Steps → 3 Stages',
+        summary: 'Simplified reconciliation of 12,000–20,000 daily access delegations by gathering operations requirements and replacing a seven-step workflow with an atomic three-stage SQL ETL.',
+        problem: 'Lagging HR tables and a fragile seven-step reconciliation flow created staffing discrepancies, manual upload slicing, and silent rejections from inactive accounts.',
+        approach: [
+          'Gathered operational requirements across risk and vendor stakeholders and authored structured BRD, PRD, and user guide documentation.',
+          'Consolidated the legacy seven-step workflow into an atomic three-stage SQL ETL pipeline joining authoritative directory sources.',
+          'Introduced pre-flight identity validation to quarantine suspended or disabled accounts before downstream updates.'
+        ],
+        outcome: 'Streamlined daily reconciliation of 12,000–20,000 access delegations into a repeatable three-stage SQL pipeline with proactive inactive-account quarantine.',
+        tools: ['GoogleSQL', 'ETL Architecture', 'Python', 'Data Validation', 'BRD / PRD'],
+        steps: [
+          { label: '7-Step Legacy', sub: 'Fragile manual sync', color: '#D93025' },
+          { label: '3-Stage SQL', sub: 'Atomic ETL joins', color: '#1A73E8' },
+          { label: 'Pre-Flight QA', sub: 'Inactive quarantine', color: '#F9AB00' },
+          { label: '12k–20k/Day', sub: 'Reconciled updates', color: '#1E8E3E' }
+        ]
+      },
+      {
+        id: 'escalation-audit',
+        title: 'Escalation Routing & Overflagging Audit (N = 214)',
+        categories: ['bi', 'policy'],
+        accent: 'var(--red)',
+        accentBg: 'var(--red-tint)',
+        metricPill: '141 / 214 Misrouted (65.9%)',
+        summary: 'Identified 141 misrouted cases in a joint audit of 214 escalations by comparing intake tags against actual case classifications, proposing pre-submission checks.',
+        problem: 'Escalation queues experienced high rejection rates and SLA drag without structured root-cause visibility into whether failures came from misrouting, out-of-scope submissions, or policy confusion.',
+        approach: [
+          'Co-executed a calibrated audit of 214 unique escalations comparing intake tags directly against specialist case classifications.',
+          'Cross-tabulated rejection and misrouting rates across tags, account tiers, policy areas, and support hubs.',
+          'Proposed pre-submission intake validation checks to block predictable routing errors upstream.'
+        ],
+        outcome: 'Identified 141 misrouted cases (65.9%) and systemic out-of-scope volume across 214 escalations, giving leadership actionable intake-gating recommendations.',
+        tools: ['GoogleSQL', 'Python', 'Root Cause Analysis', 'QA Auditing', 'Google Sheets'],
+        steps: [
+          { label: '214 Cases', sub: 'Escalation sample', color: '#1A73E8' },
+          { label: 'Tag vs. Label', sub: 'QA cross-tab audit', color: '#F9AB00' },
+          { label: '141 Misrouted', sub: '65.9% intake gap', color: '#D93025' },
+          { label: 'Intake Gates', sub: 'Pre-submit checks', color: '#1E8E3E' }
+        ]
+      },
+      {
+        id: 'reviewer-survey',
+        featured: true,
+        title: 'Global Reviewer Research & KB Standardization (N = 360)',
+        categories: ['policy', 'bi'],
+        accent: 'var(--yellow-text)',
+        accentBg: 'var(--yellow-tint)',
+        metricPill: '360 Reviewers · 4 Policy Updates · 17 KB Articles',
+        summary: 'Surveyed 360 global reviewers showing peer support outperformed written guidance—informing four global policy updates and 17 standardized knowledge base articles.',
+        problem: 'Global frontline reviewers struggled with grey-area enforcement rules and fragmented guidance, increasing escalations and inconsistent appeal decisions.',
+        approach: [
+          'Designed and analyzed a quantitative survey of 360 global reviewers across four regions using Welch\'s and paired t-tests and z-tests in Sheets and Python (SciPy).',
+          'Synthesized statistical gaps and live focus-group feedback into a 10-tab findings report for policy and operations leaders.',
+          'Coordinated cross-functional policy and ops reviews to standardize 17 frontline knowledge base articles.'
+        ],
+        outcome: 'Proved statistically (p < 0.001) that reviewers relied more on peers than written guidance, directly informing 4 global policy updates and 17 standardized KB articles.',
+        tools: ['Python (SciPy)', 'Hypothesis Testing', 'Survey Analytics', 'Knowledge Management'],
+        steps: [
+          { label: '360 Reviewers', sub: '4 global regions', color: '#1A73E8' },
+          { label: 't-Test & Z-Test', sub: 'Peer > Docs (p<.001)', color: '#F9AB00' },
+          { label: '4 Policy Updates', sub: 'Global launches', color: '#1E8E3E' },
+          { label: '17 KB Articles', sub: 'Standardized docs', color: '#1A73E8' }
+        ]
+      },
+      {
+        id: 'sla-alerts',
+        title: 'Automated Overdue Backlog & SLA Alerting Suite',
+        categories: ['ai', 'sql'],
+        accent: 'var(--blue)',
+        accentBg: 'var(--blue-tint)',
+        metricPill: '10 Blind Spots Closed · 15+ Specialists',
+        summary: 'Closed a gap in overdue reminders for 10 team members by replacing fixed mailing lists with dynamic SQL and Python alerts, adding SLA monitoring for 15+ specialists.',
+        problem: 'Static mailing lists missed newly onboarded team members and required manual maintenance, while manual SLA checking delayed action on queue breaches.',
+        approach: [
+          'Replaced fixed per-user alert configs with scheduled SQL queries dynamically grouping unresolved cases by active owner.',
+          'Built a parameterized Python email-alerting workflow with recipient guardrails and recurring SLA threshold checks.'
+        ],
+        outcome: 'Closed reminder blind spots for 10 team members, automated SLA monitoring across 15+ specialists, and eliminated recurring manual list updates.',
+        tools: ['GoogleSQL', 'Python', 'SLA Monitoring', 'Automated Alerting'],
+        steps: [
+          { label: 'Fixed Lists', sub: '10 members missed', color: '#D93025' },
+          { label: 'Dynamic SQL', sub: 'Group by owner', color: '#1A73E8' },
+          { label: 'Python Alerter', sub: 'Threshold checks', color: '#F9AB00' },
+          { label: '15+ Specialists', sub: 'Live SLA alerts', color: '#1E8E3E' }
+        ]
+      },
+      {
+        id: 'kulturehire',
+        title: 'Cross-Country Workplace Preferences Study (KultureHire)',
+        categories: ['bi', 'policy'],
+        accent: 'var(--yellow-text)',
+        accentBg: 'var(--yellow-tint)',
+        metricPill: '4,000 Responses · 11 Countries',
+        summary: 'Compared workplace and career preferences across 11 countries by standardizing 4,000 raw survey responses and building interactive Excel dashboards.',
+        problem: 'Unstructured international survey submissions contained inconsistent schemas and categorical labels that blocked reliable cross-country benchmarking.',
+        approach: [
+          'Standardized 4,000 raw survey entries across 11 countries using repeatable data-cleaning and validation rules.',
+          'Built interactive pivot-driven Excel dashboards comparing workforce expectations across geographies.'
+        ],
+        outcome: 'Delivered clean, decision-ready cross-market dashboards summarizing 4,000 standardized responses across 11 countries.',
+        tools: ['Excel', 'Data Cleaning', 'Pivot Modeling', 'Dashboards'],
+        steps: [
+          { label: '4,000 Rows', sub: 'Raw survey exports', color: '#5F6368' },
+          { label: 'Standardize', sub: '11 country schemas', color: '#1A73E8' },
+          { label: 'Pivot Model', sub: 'Cohort comparisons', color: '#F9AB00' },
+          { label: 'Excel BI', sub: 'Interactive views', color: '#1E8E3E' }
+        ]
+      }
+    ];
+
+    // Theme toggle (defaults to crisp Material 3 Light)
+    const themeToggle = document.getElementById('themeToggle');
+    themeToggle.addEventListener('click', () => {
+      const next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      try { localStorage.setItem('sg-theme', next); } catch (e) {}
+    });
+    try {
+      const saved = localStorage.getItem('sg-theme');
+      if (saved === 'dark') document.documentElement.setAttribute('data-theme', 'dark');
+    } catch (e) {}
+
+    // Wire Restricted Google Drive CV link
+    const driveLink = document.getElementById('driveCvLink');
+    const driveNotice = document.getElementById('driveMissingNotice');
+    const isDriveConfigured = DRIVE_CV_URL && DRIVE_CV_URL.startsWith('http');
+    if (isDriveConfigured) {
+      driveLink.href = DRIVE_CV_URL;
+    } else {
+      driveNotice.classList.remove('hidden');
+      driveLink.addEventListener('click', (e) => {
+        e.preventDefault();
+        driveNotice.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+      });
+    }
+
+    function buildDiagramSVG(steps) {
+      const boxW = 156;
+      const gap = 22;
+      const totalW = steps.length * boxW + (steps.length - 1) * gap + 16;
+      const parts = [];
+      steps.forEach((s, i) => {
+        const x = 8 + i * (boxW + gap);
+        parts.push(`
+          <g>
+            <rect x="${x}" y="12" width="${boxW}" height="64" rx="10" fill="var(--surface)" stroke="${s.color}" stroke-width="1.75"/>
+            <rect x="${x}" y="12" width="${boxW}" height="5" rx="2.5" fill="${s.color}"/>
+            <text x="${x + boxW / 2}" y="40" text-anchor="middle" fill="var(--text)" font-size="12" font-weight="600">${s.label}</text>
+            <text x="${x + boxW / 2}" y="58" text-anchor="middle" fill="var(--muted)" font-size="12">${s.sub}</text>
+          </g>
+        `);
+        if (i < steps.length - 1) {
+          const ax1 = x + boxW + 2;
+          const ax2 = x + boxW + gap - 4;
+          parts.push(`
+            <line x1="${ax1}" y1="44" x2="${ax2}" y2="44" stroke="var(--muted)" stroke-width="1.5"/>
+            <polygon points="${ax2},40 ${ax2 + 6},44 ${ax2},48" fill="var(--muted)"/>
+          `);
+        }
+      });
+      return `<svg viewBox="0 0 ${totalW} 88" width="${totalW}" height="88" style="min-width:100%; height:auto; display:block;" role="img" aria-label="Workflow architecture diagram">${parts.join('')}</svg>`;
+    }
+
+    const grid = document.getElementById('projectsGrid');
+    const showAllWrap = document.getElementById('showAllWrap');
+    let activeFilter = 'featured';
+
+    function setFilter(key) {
+      activeFilter = key;
+      document.querySelectorAll('.chip').forEach(c => {
+        c.classList.toggle('active', c.dataset.filter === key);
+      });
+      renderCards();
+    }
+
+    function renderCards() {
+      const filtered = activeFilter === 'all'
+        ? CASE_STUDIES
+        : activeFilter === 'featured'
+          ? CASE_STUDIES.filter(c => c.featured)
+          : CASE_STUDIES.filter(c => c.categories.includes(activeFilter));
+
+      showAllWrap.classList.toggle('hidden', activeFilter !== 'featured');
+
+      grid.innerHTML = filtered.map(c => `
+        <article data-id="${c.id}" tabindex="0" role="button" class="card case-card">
+          <div>
+            <div class="case-top">
+              <span class="metric-pill mono" style="background:${c.accentBg}; color:${c.accent};">${c.metricPill}</span>
+              <span class="view-flow">View flow →</span>
+            </div>
+            <h3 class="case-title">${c.title}</h3>
+            <p class="case-summary">${c.summary}</p>
+          </div>
+          <div class="tool-row">
+            ${c.tools.map(t => `<span class="tool-tag">${t}</span>`).join('')}
+          </div>
+        </article>
+      `).join('');
+
+      document.querySelectorAll('.case-card').forEach(card => {
+        const open = () => openModal(card.dataset.id);
+        card.addEventListener('click', open);
+        card.addEventListener('keydown', e => {
+          if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(); }
+        });
+      });
+    }
+
+    document.querySelectorAll('.chip').forEach(btn => {
+      btn.addEventListener('click', () => setFilter(btn.dataset.filter));
+    });
+    document.getElementById('showAllBtn').addEventListener('click', () => setFilter('all'));
+
+    // Case study modal
+    const modal = document.getElementById('caseModal');
+    function openModal(id) {
+      const c = CASE_STUDIES.find(x => x.id === id);
+      if (!c) return;
+      const badge = document.getElementById('modalBadge');
+      badge.textContent = c.metricPill;
+      badge.style.background = c.accentBg;
+      badge.style.color = c.accent;
+
+      document.getElementById('modalTitle').textContent = c.title;
+      document.getElementById('modalDiagram').innerHTML = buildDiagramSVG(c.steps);
+      document.getElementById('modalProblem').textContent = c.problem;
+      document.getElementById('modalApproach').innerHTML = c.approach.map(a => `<li>${a}</li>`).join('');
+      document.getElementById('modalOutcome').textContent = c.outcome;
+      document.getElementById('modalTools').innerHTML = c.tools.map(t => `<span class="tool-tag mono">${t}</span>`).join('');
+      modal.classList.add('open');
+    }
+    function closeModal() { modal.classList.remove('open'); }
+    document.getElementById('closeModal').addEventListener('click', closeModal);
+    modal.addEventListener('click', e => { if (e.target === modal) closeModal(); });
+
+    // CV modal
+    const resumeModal = document.getElementById('resumeModal');
+    const openResume = () => resumeModal.classList.add('open');
+    const closeResume = () => resumeModal.classList.remove('open');
+    document.getElementById('resumeBtn').addEventListener('click', openResume);
+    document.getElementById('resumeBtnFooter').addEventListener('click', openResume);
+    document.getElementById('closeResumeModal').addEventListener('click', closeResume);
+    resumeModal.addEventListener('click', e => { if (e.target === resumeModal) closeResume(); });
+
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape') { closeModal(); closeResume(); }
+    });
+
+    // Copy email buttons
+    function bindCopy(btnId, labelId, defaultText) {
+      const btn = document.getElementById(btnId);
+      const lbl = document.getElementById(labelId);
+      btn.addEventListener('click', () => {
+        if (navigator.clipboard) navigator.clipboard.writeText('siddhant.ghosh.work@gmail.com').catch(() => {});
+        lbl.textContent = 'Copied!';
+        setTimeout(() => { lbl.textContent = defaultText; }, 1800);
+      });
+    }
+    bindCopy('copyEmailHero', 'copyEmailHeroLabel', 'siddhant.ghosh.work@gmail.com');
+    bindCopy('copyEmailFooter', 'copyEmailFooterLabel', 'Copy Email');
+
+    renderCards();
+  </script>
+</body>
+</html>
